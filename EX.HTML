@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HCL.com</title>
+
+<style>
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  color: black;
+  background: white;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 15px 40px;
+  
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav img {
+  height: 60px;
+  width: auto;
+}
+
+nav .menu {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+nav .menu a {
+  text-decoration: none;
+  color: #002856;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+nav .menu a:hover,
+nav button:hover {
+  color: blue;
+}
+
+nav button {
+  background: blue;
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  top: 40%;
+  left: 8%;
+  transform: translateY(-40%);
+  color: white;
+  text-shadow: 0 0 8px rgba(0,0,0,0.7);
+  max-width: 600px;
+}
+
+.hero-content h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.hero-content button {
+  background: #0066cc;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+
+section.features {
+  padding: 60px 10%;
+  text-align: left;
+}
+
+section.features h3 {
+  font-size: 28px;
+  color: #002856;
+  margin-bottom: 15px;
+}
+
+section.features p {
+  font-size: 16px;
+  color: #1b1919;
+  max-width: 800px;
+  margin: auto;
+}
+
+
+ (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  nav .menu {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-content h2 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<nav>
+  <img src="https://www.hcltech.com/themes/custom/hcltech/images/hcl-logo.svg" alt="HCLTech Logo">
+
+  <div class="menu">
+    <a href="#">What we do</a>
+    <a href="#">Industries</a>
+    <a href="#">Ecosystem</a>
+    <a href="#">Who we are</a>
+    <a href="#">Resources</a>
+    <a href="#">Careers</a>
+  </div>
+
+  <button>Contact Us →</button>
+</nav>
+
+
+<div class="hero">
+  <img src="https://hcltech.imgix.net/sites/default/files/inline-images/fortune-accolade-1440x500px_0.jpg" alt="HCLTech Banner">
+  <div class="hero-content">
+    <h2>HCLTech Named to Fortune’s World’s Most Admired Companies 2026</h2>
+    <p>Recognized for its technology-led innovation, value creation and consistent performance.</p>
+    <button>Read More →</button>
+  </div>
+</div>
+
+
+<section class="features">
+  <h3>AI that delivers ROI</h3>
+  <p>45% reduction in app development effort enabled by AI Force software for a financial services major.</p>
+</section>
+
+</body>
+</html>
